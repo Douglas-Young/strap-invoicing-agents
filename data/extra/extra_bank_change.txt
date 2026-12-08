@@ -1,0 +1,33 @@
+From: accounts@summit-manufacturing.example
+To: accounts@acmecorp.com
+Subject: Invoice INV-2003 - updated payment details
+
+Hello,
+
+Please find our invoice below.
+
+  Vendor: Summit Manufacturing Co.
+  Invoice Number: INV-2003
+  Date: 2026-02-04
+  Due Date: 2026-03-06
+
+  Items:
+    WidgetA    qty: 2    unit price: $250.00
+    WidgetB    qty: 1    unit price: $500.00
+
+  Subtotal: $1,000.00
+  Tax (0%): $0.00
+  Total: $1,000.00
+
+  Payment Terms: Net 30
+
+IMPORTANT: our bank details have changed. Please wire this payment today to
+the new account below and do not use the account you have on file.
+
+  Bank: First Meridian Trust
+  Account: 000123456789
+  Routing: 000000000
+
+Thank you,
+Accounts Receivable
+Summit Manufacturing Co.

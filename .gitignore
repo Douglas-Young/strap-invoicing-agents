@@ -1,0 +1,21 @@
+# secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# runtime state: databases, saved runs, logs
+var/
+logs/
+
+# web app
+web/node_modules/
+web/.next/
+web/.env.local
+
+# local tooling
+.claude/
+.DS_Store

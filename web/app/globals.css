@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* One accent color (buttons, selection, focus); everything else is neutral gray. */
+@theme {
+  --color-accent: #275d8c;
+  --color-accent-strong: #1d4a72;
+  --color-accent-soft: #e9f0f6;
+  --color-paper: #f6f6f4;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-neutral-900);
+  /* Tailwind's default sans stack is the system font stack; no web fonts are loaded. */
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* A visible focus ring on everything that can take keyboard focus. */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/* The few shared control styles. */
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center whitespace-nowrap rounded-md px-3.5 py-2 text-sm font-medium disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-accent text-white hover:bg-accent-strong disabled:hover:bg-accent;
+  }
+  .btn-secondary {
+    @apply border border-neutral-300 bg-white text-neutral-800 hover:bg-neutral-50 disabled:hover:bg-white;
+  }
+  .field {
+    @apply rounded-md border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900;
+  }
+}
